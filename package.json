@@ -26,6 +26,7 @@
   },
   "overrides": {
     "fflate": "^0.6.11",
-    "@xmldom/xmldom": "^0.9.12"
+    "@xmldom/xmldom": "^0.9.12",
+    "tar": "^8.0.2"
   }
 }
